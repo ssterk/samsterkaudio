@@ -1,1 +1,8 @@
+# Pressing moved to its own domain. Keep already-shared invite links (and
+# anything bookmarked) working: /pressing/invite/abc → /invite/abc, etc.
+/pressing                 https://pressing.samsterkaudio.com/          301
+/pressing/*               https://pressing.samsterkaudio.com/:splat    301
+# Old iOS-app builds called the API here. 308 keeps the method and body.
+/api/pressing/*           https://pressing.samsterkaudio.com/api/:splat 308
+
 /index.html / 200
