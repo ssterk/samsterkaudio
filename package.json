@@ -1,17 +1,10 @@
 {
   "name": "samsterkaudio.com",
   "version": "1.0.0",
-  "description": "samsterkaudio.com static site, deployed via Cloudflare Pages",
+  "description": "samsterkaudio.com static site, deployed as a Cloudflare Workers static-assets project",
   "private": true,
   "scripts": {
-    "dev:worker": "wrangler dev",
-    "dev:app": "vite dev --config pressing-app/vite.config.ts",
-    "build": "vite build --config pressing-app/vite.config.ts",
-    "deploy": "npm run build && wrangler deploy",
-    "typecheck": "tsc --noEmit && tsc --noEmit -p pressing-app/tsconfig.json",
-    "db:generate": "drizzle-kit generate",
-    "db:migrate:local": "wrangler d1 migrations apply pressing --local",
-    "db:migrate:remote": "wrangler d1 migrations apply pressing --remote",
+    "deploy": "wrangler deploy",
     "login": "wrangler login",
     "whoami": "wrangler whoami"
   },
@@ -21,24 +14,6 @@
   },
   "homepage": "https://github.com/ssterk/samsterkaudio#readme",
   "devDependencies": {
-    "@cloudflare/workers-types": "^5.20260829.1",
-    "@tailwindcss/vite": "^4.3.3",
-    "@types/react": "^19.2.17",
-    "@types/react-dom": "^19.2.3",
-    "@vitejs/plugin-react": "^6.0.3",
-    "drizzle-kit": "^0.31.10",
-    "tailwindcss": "^4.3.3",
-    "typescript": "^7.0.2",
-    "vite": "^8.1.5",
     "wrangler": "^4.127.1"
-  },
-  "dependencies": {
-    "@better-auth/expo": "^1.7.2",
-    "better-auth": "^1.7.2",
-    "drizzle-orm": "^0.45.2",
-    "hono": "^4.13.5",
-    "react": "^19.2.7",
-    "react-dom": "^19.2.7",
-    "react-router-dom": "^7.18.3"
   }
 }
