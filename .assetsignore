@@ -10,6 +10,7 @@ package-lock.json
 wrangler.jsonc
 tsconfig.json
 DEPLOY.txt
+samsterkaudio.com.code-workspace
 
 # secrets — never serve these as static assets
 .dev.vars
