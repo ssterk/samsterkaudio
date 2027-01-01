@@ -1,6 +1,83 @@
 {
   "items": [
     {
+      "id": "api-2500-plus",
+      "title": "API 2500+ stereo bus compressor",
+      "price": "$2,650",
+      "priceNote": "",
+      "status": "available",
+      "description": [
+        "API 2500+ stereo bus compressor in a 1U rack unit. This is the current version, with the Mix knob for parallel compression.",
+        "I bought it new about a year ago. Everything works. Comes with the original box."
+      ],
+      "specs": [
+        "Threshold, attack, ratio and release controls, plus a variable release knob",
+        "Thrust circuit with three settings, to keep low end from driving the compression",
+        "Old (feedback) and New (feed-forward) compression types",
+        "Hard, medium or soft knee",
+        "Adjustable left/right link, or use it as two channels sharing one setting",
+        "Blend and Mix controls, with automatic or manual makeup gain",
+        "Two VU meters for input, output or gain reduction",
+        "Balanced XLR inputs and outputs, with a 1/4 inch sidechain jack on each channel",
+        "1U rack mount, set for 120V"
+      ],
+      "photos": [
+        {
+          "src": "/images/for-sale/api-2500-plus-1.webp",
+          "alt": "API 2500+ front panel",
+          "width": 1400,
+          "height": 340
+        },
+        {
+          "src": "/images/for-sale/api-2500-plus-2.webp",
+          "alt": "Top of the API 2500+ case",
+          "width": 1400,
+          "height": 773
+        },
+        {
+          "src": "/images/for-sale/api-2500-plus-3.webp",
+          "alt": "Back of the API 2500+, with XLR and sidechain connections",
+          "width": 1400,
+          "height": 389
+        }
+      ]
+    },
+    {
+      "id": "distressor-el8",
+      "title": "Empirical Labs Distressor EL8",
+      "price": "$900",
+      "priceNote": "",
+      "status": "available",
+      "description": [
+        "Empirical Labs Distressor EL8 compressor in a 1U rack unit. A studio standard on vocals, drums and bass.",
+        "It works fine, with one fault: the settings memory doesn’t work. It doesn’t remember its button settings (ratio, detector and audio modes) when it’s switched off, so you set them again each time you turn it on. The price reflects that. This is the standard EL8, without British Mode."
+      ],
+      "specs": [
+        "Input, attack, release and output knobs",
+        "Eight ratios, from 1:1 to 20:1 plus Nuke, including the 10:1 Opto mode",
+        "Dist 2 and Dist 3 modes for added harmonics",
+        "High-pass filters in the audio path and the detector, plus a detector mid boost",
+        "16-step LED gain reduction meter",
+        "XLR and 1/4 inch inputs and outputs",
+        "Stereo link jacks, for pairing with a second Distressor",
+        "1U rack mount"
+      ],
+      "photos": [
+        {
+          "src": "/images/for-sale/distressor-el8-1.webp",
+          "alt": "Distressor EL8 front panel",
+          "width": 1400,
+          "height": 272
+        },
+        {
+          "src": "/images/for-sale/distressor-el8-2.webp",
+          "alt": "Back of the Distressor EL8, with XLR, 1/4 inch and stereo link jacks",
+          "width": 1400,
+          "height": 396
+        }
+      ]
+    },
+    {
       "id": "capi-fc526",
       "title": "CAPI FC526 XFMR compressors",
       "price": "$650 each",
