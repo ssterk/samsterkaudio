@@ -235,6 +235,46 @@
       ]
     },
     {
+      "id": "warm-audio-wa76",
+      "title": "Warm Audio WA76 compressor",
+      "price": "$275",
+      "priceNote": "",
+      "status": "available",
+      "description": [
+        "Warm Audio WA76 limiting amplifier, a 1176-style FET compressor in a 2U rack unit. Good on vocals, drums and bass.",
+        "I bought it new in 2015. It works, with one fault: the light in the VU meter is out. The needle still moves. The front panel has a mottled bronze look instead of the factory solid black, shown in the photos. Comes with the original box and the power adapter."
+      ],
+      "specs": [
+        "Input, output, attack and release controls",
+        "Ratio buttons for 4:1, 8:1, 12:1 and 20:1, plus all-buttons-in",
+        "CineMag transformers",
+        "Balanced XLR and 1/4 inch TRS inputs and outputs",
+        "Input pad switch on the back",
+        "VU meter shows gain reduction or output level",
+        "2U rack mount, runs on an external 24V AC adapter (included)"
+      ],
+      "photos": [
+        {
+          "src": "/images/for-sale/wa76-1.webp",
+          "alt": "Warm Audio WA76 front panel, with a mottled bronze look",
+          "width": 1400,
+          "height": 462
+        },
+        {
+          "src": "/images/for-sale/wa76-2.webp",
+          "alt": "Top of the WA76 case",
+          "width": 1400,
+          "height": 679
+        },
+        {
+          "src": "/images/for-sale/wa76-3.webp",
+          "alt": "Back of the WA76, with XLR and TRS inputs and outputs",
+          "width": 1400,
+          "height": 476
+        }
+      ]
+    },
+    {
       "id": "nakamichi-cr-1a",
       "title": "Nakamichi CR-1A cassette deck",
       "price": "$200",
