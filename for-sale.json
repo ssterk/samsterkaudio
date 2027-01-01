@@ -1,6 +1,49 @@
 {
   "items": [
     {
+      "id": "apollo-x16",
+      "title": "Universal Audio Apollo x16 interface",
+      "price": "$2,100",
+      "priceNote": "",
+      "status": "available",
+      "description": [
+        "Universal Audio Apollo x16, a 16-channel Thunderbolt 3 audio interface in a 1U rack unit. This is the original version, not the Gen 2.",
+        "It works well and comes with its power supply. The top cover has scratches and scuffs, shown in the photos. The front panel looks clean.",
+        "Hardware only. My UAD plug-ins are not included. You register it to your own Universal Audio account."
+      ],
+      "specs": [
+        "16 line inputs and 16 line outputs on DB25 connectors",
+        "Two XLR monitor outputs with a front panel volume knob",
+        "AES/EBU digital input and output on XLR",
+        "Word clock in and out",
+        "HEXA Core (six-chip) UAD DSP for running UAD plug-ins",
+        "24-bit, up to 192 kHz",
+        "Two Thunderbolt 3 ports, for Mac or Windows",
+        "No mic preamps, so you’ll need your own for microphones",
+        "Thunderbolt and DB25 cables are not included"
+      ],
+      "photos": [
+        {
+          "src": "/images/for-sale/apollo-x16-1.webp",
+          "alt": "Universal Audio Apollo x16 front panel",
+          "width": 1400,
+          "height": 484
+        },
+        {
+          "src": "/images/for-sale/apollo-x16-2.webp",
+          "alt": "Top of the Apollo x16 case, with scratches and scuffs",
+          "width": 1400,
+          "height": 942
+        },
+        {
+          "src": "/images/for-sale/apollo-x16-3.webp",
+          "alt": "Back of the Apollo x16, with Thunderbolt, word clock, AES/EBU, monitor and DB25 connections",
+          "width": 1400,
+          "height": 571
+        }
+      ]
+    },
+    {
       "id": "api-2500-plus",
       "title": "API 2500+ stereo bus compressor",
       "price": "$2,650",
