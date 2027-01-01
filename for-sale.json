@@ -1,0 +1,275 @@
+{
+  "items": [
+    {
+      "id": "capi-fc526",
+      "title": "CAPI FC526 XFMR compressors",
+      "price": "$650 each",
+      "priceNote": "or $1,200 for both",
+      "status": "available",
+      "description": [
+        "Two CAPI (Classic Audio Products of Illinois) FC526 XFMR compressors for 500 series racks, Litz transformer version. 1176-style FET compression with API-style op-amps and transformers.",
+        "These are not home-built kits. Both boards carry the “Built by CAPI” tag, dated August 2019. Both fully work."
+      ],
+      "specs": [
+        "Input, output, attack, release and ratio controls",
+        "Ratio goes up to 20:1, plus all-buttons-in (ABI)",
+        "Sidechain high-pass filter, so low end doesn’t trigger the compression",
+        "Gain reduction on/off switch, to use just the transformer and op-amp tone",
+        "Bypass switch and LED gain reduction meter",
+        "Each takes one 500 series slot. Rack not included."
+      ],
+      "photos": [
+        {
+          "src": "/images/for-sale/fc526-1.webp",
+          "alt": "Front panels of both CAPI FC526 compressors",
+          "width": 1312,
+          "height": 1400
+        },
+        {
+          "src": "/images/for-sale/fc526-2.webp",
+          "alt": "Side view of both FC526 circuit boards",
+          "width": 1400,
+          "height": 1051
+        },
+        {
+          "src": "/images/for-sale/fc526-3.webp",
+          "alt": "Both FC526 circuit boards from above",
+          "width": 1400,
+          "height": 1050
+        }
+      ]
+    },
+    {
+      "id": "api-550a",
+      "title": "API 550A equalizer",
+      "price": "$950",
+      "priceNote": "",
+      "status": "available",
+      "description": [
+        "API 550A discrete 3-band equalizer for 500 series racks.",
+        "I bought it new, it’s in mint condition, and it fully works. The front panel and knobs are clean. The metal case has a few light marks from handling, shown in the photos."
+      ],
+      "specs": [
+        "Three overlapping bands with 7 switched frequencies each, from 30 Hz to 20 kHz",
+        "Up to 12 dB of boost or cut per band, in stepped positions",
+        "Proportional Q, so the curve narrows as you boost or cut more",
+        "High and low bands switch between shelf and peak",
+        "Separate band-pass filter switch, plus an EQ in/out button",
+        "Takes one 500 series slot. Rack not included."
+      ],
+      "photos": [
+        {
+          "src": "/images/for-sale/api-550a-1.webp",
+          "alt": "API 550A front panel",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "src": "/images/for-sale/api-550a-2.webp",
+          "alt": "API 550A side of the case",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "src": "/images/for-sale/api-550a-3.webp",
+          "alt": "API 550A rear edge connector",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "src": "/images/for-sale/api-550a-4.webp",
+          "alt": "API 550A top of the case",
+          "width": 834,
+          "height": 1400
+        }
+      ]
+    },
+    {
+      "id": "api-560",
+      "title": "API 560 graphic equalizer",
+      "price": "$790",
+      "priceNote": "",
+      "status": "available",
+      "description": [
+        "API 560 discrete 10-band graphic equalizer for 500 series racks.",
+        "I bought it new, it’s in mint condition, and it fully works. The front panel and sliders are clean. The metal case has a few light marks from handling, shown in the photos."
+      ],
+      "specs": [
+        "Ten bands, one octave apart, from 31 Hz to 16 kHz",
+        "Up to 12 dB of boost or cut per band, with a center detent at zero",
+        "Proportional Q, so the curve narrows as you boost or cut more",
+        "API 2520 op-amp and output transformer",
+        "EQ in/out button with LED",
+        "Takes one 500 series slot. Rack not included."
+      ],
+      "photos": [
+        {
+          "src": "/images/for-sale/api-560-1.webp",
+          "alt": "API 560 front panel",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "src": "/images/for-sale/api-560-2.webp",
+          "alt": "API 560 side of the case",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "src": "/images/for-sale/api-560-3.webp",
+          "alt": "API 560 rear edge connector",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "src": "/images/for-sale/api-560-4.webp",
+          "alt": "API 560 top of the case",
+          "width": 1050,
+          "height": 1400
+        }
+      ]
+    },
+    {
+      "id": "capi-vp28",
+      "title": "CAPI VP28 DBL² preamps",
+      "price": "$1,000",
+      "priceNote": "for the pair",
+      "status": "available",
+      "description": [
+        "Matching pair of CAPI (Classic Audio Products of Illinois) VP28 DBL² two-stage mic/line preamps for 500 series racks. API-style sound, with two discrete op-amps in each.",
+        "I bought both brand new in October 2022 from Trace Audio in Nashville, who built them. Both work flawlessly. Sold as a pair."
+      ],
+      "specs": [
+        "Litz wire output transformers, CAPI CA2622 input transformers",
+        "Stepped preamp gain and a stepped output fader",
+        "Mic/line switch, so you can also run tracks or line gear through them",
+        "Pad, polarity and 48V phantom power",
+        "High-pass filter at 40, 80 or 160 Hz, switchable between 6 and 12 dB per octave",
+        "Each takes one 500 series slot. Rack not included."
+      ],
+      "photos": [
+        {
+          "src": "/images/for-sale/vp28-pair-1.webp",
+          "alt": "Front panels of both CAPI VP28 preamps",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "src": "/images/for-sale/vp28-pair-2.webp",
+          "alt": "Side view of both VP28 circuit boards",
+          "width": 1050,
+          "height": 1400
+        }
+      ]
+    },
+    {
+      "id": "diyre-eqp5",
+      "title": "DIYRE EQP5 equalizers",
+      "price": "$750",
+      "priceNote": "for the pair",
+      "status": "available",
+      "description": [
+        "Pair of DIYRE EQP5 passive equalizers for 500 series racks, based on the Pultec EQP-1A3. Good for stereo use on a mix bus, or on two separate tracks.",
+        "These are not home-built kits. They were sold to me as built by DIYRE. Both work flawlessly. Sold as a pair."
+      ],
+      "specs": [
+        "Vintage output version, with an output transformer and a Rogue Five discrete op-amp",
+        "Low boost and low cut, each at 30 or 60 Hz",
+        "High boost at 10 or 16 kHz, high cut at 10 or 20 kHz",
+        "Stepped controls, so settings are easy to match and recall",
+        "EQ in/out button",
+        "Each takes one 500 series slot. Rack not included."
+      ],
+      "photos": [
+        {
+          "src": "/images/for-sale/eqp5-pair-1.webp",
+          "alt": "Front panels of both DIYRE EQP5 equalizers",
+          "width": 1050,
+          "height": 1400
+        },
+        {
+          "src": "/images/for-sale/eqp5-pair-2.webp",
+          "alt": "Side view of both EQP5 circuit boards",
+          "width": 1050,
+          "height": 1400
+        }
+      ]
+    },
+    {
+      "id": "bento-8-pro",
+      "title": "Fredenstein Bento 8 Pro rack",
+      "price": "$375",
+      "priceNote": "",
+      "status": "available",
+      "description": [
+        "Fredenstein Bento 8 Pro, an 8-slot rack for 500 series modules with a built-in power supply, VU meters and a headphone amp.",
+        "It fully works, and it has been loaded with modules its whole life. Comes with the original box. This is the empty rack only. Modules are not included."
+      ],
+      "specs": [
+        "Eight slots, each with its own XLR input and output on the back",
+        "Built-in linear power supply, rated at 500 mA per slot, with 48V phantom power",
+        "Two VU meters and a headphone output with volume, with left and right selectors to choose which slots you see and hear",
+        "Switches on the back link neighboring slots, for chaining modules or stereo-linking compressors",
+        "Ground lift switch",
+        "3U rack mount, 110V"
+      ],
+      "photos": [
+        {
+          "src": "/images/for-sale/bento8-pro-1.webp",
+          "alt": "Bento 8 Pro front, with empty slots",
+          "width": 1400,
+          "height": 567
+        },
+        {
+          "src": "/images/for-sale/bento8-pro-2.webp",
+          "alt": "Inside the Bento 8 Pro, showing the eight slot connectors",
+          "width": 1400,
+          "height": 795
+        },
+        {
+          "src": "/images/for-sale/bento8-pro-3.webp",
+          "alt": "Bento 8 Pro back, with XLR inputs and outputs",
+          "width": 1400,
+          "height": 504
+        }
+      ]
+    },
+    {
+      "id": "nakamichi-cr-1a",
+      "title": "Nakamichi CR-1A cassette deck",
+      "price": "$200",
+      "priceNote": "",
+      "status": "available",
+      "description": [
+        "Nakamichi CR-1A two-head cassette deck in black, from around 1988.",
+        "It works, with one fault: the tape counter doesn’t move and stays at 000. The front looks clean. The top cover has scratches and ring marks, shown in the photos."
+      ],
+      "specs": [
+        "Dolby B and C noise reduction",
+        "Works with Type I, II and IV (metal) tapes",
+        "RCA line in and out, plus a headphone jack",
+        "About 17 x 4 x 10.5 inches and 12 lb"
+      ],
+      "photos": [
+        {
+          "src": "/images/for-sale/nakamichi-1.webp",
+          "alt": "Nakamichi CR-1A front panel",
+          "width": 1400,
+          "height": 421
+        },
+        {
+          "src": "/images/for-sale/nakamichi-2.webp",
+          "alt": "Top cover of the CR-1A, with scratches and ring marks",
+          "width": 1400,
+          "height": 1050
+        },
+        {
+          "src": "/images/for-sale/nakamichi-3.webp",
+          "alt": "Back of the CR-1A",
+          "width": 1400,
+          "height": 1050
+        }
+      ]
+    }
+  ]
+}
