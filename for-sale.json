@@ -316,6 +316,55 @@
       ]
     },
     {
+      "id": "studio-desk",
+      "title": "Custom wood studio desk with two rack bays",
+      "price": "$400",
+      "priceNote": "",
+      "status": "available",
+      "description": [
+        "Custom-built wood desk for a recording or mixing setup. It has two angled rack bays on top, one on each side, so your gear faces you while you work. There’s a raised shelf between them, a gently curved front edge, and a small open cubby under the right side.",
+        "Used, with visible wear: chips on both front corners (the left one goes down to bare wood), worn finish and small dings along the front edge, light scratches on the top, and a small gouge in the wood trim of the left rack bay. The close-up photos show it.",
+        "Desk only. The rack gear, speakers, screens and everything else in the photos are not included. It’s big, so please bring a helper and a truck or van."
+      ],
+      "specs": [
+        "8 rack spaces on each side, 16 total",
+        "Comes apart for moving",
+        "Exact dimensions coming soon. Ask if you need them now"
+      ],
+      "photos": [
+        {
+          "src": "/images/for-sale/studio-desk-1.webp",
+          "alt": "Custom wood studio desk with gear in both angled rack bays. The gear is not included",
+          "width": 1400,
+          "height": 864
+        },
+        {
+          "src": "/images/for-sale/studio-desk-2.webp",
+          "alt": "Chipped left front corner of the desk, down to bare wood",
+          "width": 1400,
+          "height": 1050
+        },
+        {
+          "src": "/images/for-sale/studio-desk-3.webp",
+          "alt": "Chipped right front corner of the desk",
+          "width": 1400,
+          "height": 1050
+        },
+        {
+          "src": "/images/for-sale/studio-desk-4.webp",
+          "alt": "Worn finish along the front edge of the desk",
+          "width": 1400,
+          "height": 1050
+        },
+        {
+          "src": "/images/for-sale/studio-desk-5.webp",
+          "alt": "Small gouge in the wood trim of the left rack bay",
+          "width": 1050,
+          "height": 1400
+        }
+      ]
+    },
+    {
       "id": "bento-8-pro",
       "title": "Fredenstein Bento 8 Pro rack",
       "price": "$375",
